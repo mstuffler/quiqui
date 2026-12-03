@@ -30,5 +30,4 @@ p, ul { margin: 0 0 12px; }
 ul { padding-left: 22px; }
 li { margin-bottom: 6px; }
 a { color: inherit; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
-.todo { background: #ff3b30; color: #fff; padding: 0 4px; border-radius: 4px; }
 footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
